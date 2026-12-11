@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "NUIGOTO｜棉花娃成本管理",
+  "short_name": "NUIGOTO",
+  "lang": "zh-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f4f1",
+  "theme_color": "#f7efef",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
