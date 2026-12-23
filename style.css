@@ -75,3 +75,12 @@ button.smallbtn,#copyQty,#copySpec,[data-instructions-copy],.photoactions button
 @media(max-width:350px){.work-fields,.rowfields,.payfields{grid-template-columns:minmax(0,1fr)!important}.work-fields>div{grid-column:1/-1}.work-key-grid{grid-template-columns:minmax(0,1fr)}.project-view .detailnavright{gap:3px}.project-view .navrow>button{padding:7px 8px;font-size:12px}.privacy-v9{font-size:10px}.headrow .paircover{width:96px}.entrysummary .entry-money094{font-size:12px}.target094{grid-template-columns:1fr}}
 /* Separate complete size information from tiny cover badges; keep the size token together. */
 .size-mapping094{display:flex!important;flex-wrap:wrap;gap:2px 8px;color:var(--muted);line-height:1.35;min-width:0}.size-mapping094>span{min-width:0;max-width:100%;overflow-wrap:anywhere}.size-mapping094 .nowrap094{white-space:nowrap}.hidesize .size-mapping094{display:none!important}.project-view .headrow>div:last-child .size-mapping094{margin-top:3px}.tileinfo .size-mapping094{font-size:11px}.project-view{scroll-padding-top:calc(var(--sticky-nav094) + var(--sticky-tabs094) + 12px)}
+/* v0.9.5: price suggestions and numeric inputs; preserve theme variables. */
+.suggestions095,.forecast095{display:grid;gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;margin:12px 0;min-width:0}
+.suggestions095{background:var(--subsoft)}.forecast095{background:var(--soft)}
+.suggestion095{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}.suggestion095>span{flex:1 1 70px;overflow-wrap:anywhere;min-width:0}.suggestion095>b{font-variant-numeric:tabular-nums;white-space:nowrap}.suggestion095>button{margin-left:auto;flex:0 0 auto}
+.forecast-mix095{display:flex;flex-wrap:wrap;gap:6px 12px}.forecast-mix095>span{overflow-wrap:anywhere}.forecast-grid095{margin:0;grid-template-columns:repeat(2,minmax(0,1fr))}.forecast-grid095>div{min-width:0}.forecast-grid095 b{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+input[data-grouped095]{font-variant-numeric:tabular-nums;min-width:0;max-width:100%;font-size:max(16px,1em)}input[data-grouped095][aria-invalid]{border-color:var(--red);outline-color:var(--red)}
+@media(max-width:360px){.forecast-grid095{grid-template-columns:1fr}.suggestion095>b{white-space:normal;overflow-wrap:anywhere}}
+/* Shared KIROKU rule: full-row touch targets without reducing text size. */
+.simple-fold>summary,.finished-group>summary,.home-overview>summary{min-height:48px;box-sizing:border-box}
